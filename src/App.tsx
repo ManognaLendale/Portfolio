@@ -181,7 +181,7 @@ export default function App() {
                 <button
                   onClick={() =>
                     (window.location.href =
-                      "https://github.com/ManognaLendale/Employee-Dashboard")
+                      "https://github.com/ManognaLendale")
                   }
                   className="px-4 sm:px-5 py-2.5 rounded-lg bg-white/85 border transition hover:bg-white"
                   style={{
@@ -473,7 +473,7 @@ export default function App() {
                 <span className="font-medium">GitHub:</span>
                 {/* <span className="text-white/70"></span> */}
                 <a
-                  href="https://github.com/Manogna132"
+                  href="https://github.com/ManognaLendale"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:underline"
